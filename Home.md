@@ -18,6 +18,4 @@ If you look to Solution Explorer you see couple of files here. GraphX.h and Grap
 
 ##Collaborate!
 This is a full open-source project. Any person can improve it! See Issues link, to see what you can do right now!
-But there are some rules for participants, describing code style in project. 
-
-###Code style rules for participants 
+But there are some rules for participants, describing code style in project. All rules lie in wiki-page "Code style" 
