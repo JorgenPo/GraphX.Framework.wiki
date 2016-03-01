@@ -3,7 +3,7 @@
 * Create error structures **+**
 * Create virtual methods for handle input **+**
 * Create color enumerations **+**
-* Define more draw methods (shapes ...)
+* Define more draw methods (shapes ...) **+**
 
 #VERSION: dev 0.05
 
