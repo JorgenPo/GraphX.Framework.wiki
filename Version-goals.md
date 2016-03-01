@@ -7,7 +7,7 @@
 
 #VERSION: dev 0.05
 
-* 
+* Methods GetWindowWidth(), ...Height(), SetWindowFullScreen()
 * 
 * 
 * 
